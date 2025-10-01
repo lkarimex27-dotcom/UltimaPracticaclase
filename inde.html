@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Admetriko | Aprende nuevas tecnologías y servicios web</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <!-- Logo estilo computador abierto -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="60"
+          height="60"
+          viewBox="0 0 120 100"
+          fill="none"
+        >
+          <!-- Pantalla -->
+          <rect
+            x="20"
+            y="10"
+            width="80"
+            height="50"
+            rx="6"
+            fill="#1e293b"
+            stroke="#6366f1"
+            stroke-width="3"
+          />
+          <!-- Reflejo en pantalla -->
+          <rect x="25" y="15" width="70" height="40" rx="4" fill="url(#grad)" />
+          <!-- Teclado/base -->
+          <rect
+            x="10"
+            y="65"
+            width="100"
+            height="15"
+            rx="3"
+            fill="#334155"
+            stroke="#6366f1"
+            stroke-width="2"
+          />
+          <!-- Touchpad -->
+          <rect x="50" y="70" width="20" height="6" rx="2" fill="#6366f1" />
+          <!-- Gradiente -->
+          <defs>
+            <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6366f1" stop-opacity="0.8" />
+              <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.8" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <span>Admetriko</span>
+      </div>
+
+      <nav>
+        <a href="#cursos">Cursos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#login" class="btn">Iniciar Sesión</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Aprende y transforma tu mundo digital con Admetriko</h1>
+        <p>
+          Te enseñamos las tecnologías más demandadas y creamos sitios web
+          modernos, rápidos y totalmente responsivos. ¡Eleva tus ideas al
+          siguiente nivel!
+        </p>
+        <a href="#servicios" class="btn btn-primary">Ver servicios</a>
+        <a href="#cursos" class="btn btn-secondary">Explorar cursos</a>
+      </div>
+      <div class="hero-img">
+        <img src="image-removebg-preview (1).png" alt="Tecnología moderna" />
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="servicios">
+      <h2>Servicios que ofrecemos</h2>
+      <div class="cards">
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=400&q=80"
+            alt="Web Responsive"
+          />
+          <h3>Páginas Web Responsivas</h3>
+          <p>
+            Sitios únicos, adaptados a móviles y optimizados para velocidad y
+            SEO.
+          </p>
+        </div>
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=400&q=80"
+            alt="Mentoría"
+          />
+          <h3>Mentorías y Cursos</h3>
+          <p>
+            Capacitación práctica para estudiantes y empresas en nuevas
+            tecnologías.
+          </p>
+        </div>
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80"
+            alt="Consultoría"
+          />
+          <h3>Consultoría Tecnológica</h3>
+          <p>
+            Analizamos tu proyecto y te guiamos en la elección de las mejores
+            herramientas.
+          </p>
+        </div>
+        <div class="card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/888/888879.png"
+            alt="Apps Móviles"
+          />
+          <h3>Apps Móviles</h3>
+          <p>Aplicaciones intuitivas y modernas para iOS y Android.</p>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=400&q=80"
+            alt="Branding"
+          />
+          <h3>Branding Digital</h3>
+          <p>
+            Construimos tu identidad digital para que tu marca brille en
+            internet.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cursos -->
+    <section id="cursos" class="cursos">
+      <h2>Cursos destacados</h2>
+      <div class="curso-cards">
+        <details class="curso-card">
+          <summary>HTML & CSS</summary>
+          <p>Aprende a estructurar y dar estilo a tus páginas.</p>
+          <button class="btn-inscribirse">Inscribirme</button>
+        </details>
+
+        <details class="curso-card">
+          <summary>JavaScript moderno</summary>
+          <p>Domina la lógica y crea experiencias dinámicas.</p>
+          <button class="btn-inscribirse">Inscribirme</button>
+        </details>
+
+        <details class="curso-card">
+          <summary>Diseño web responsivo</summary>
+          <p>Construye sitios que funcionan en cualquier pantalla.</p>
+          <button class="btn-inscribirse">Inscribirme</button>
+        </details>
+
+        <details class="curso-card">
+          <summary>React & Frameworks</summary>
+          <p>Desarrolla interfaces potentes con tecnologías líderes.</p>
+          <button class="btn-inscribirse">Inscribirme</button>
+        </details>
+
+        <details class="curso-card">
+          <summary>Bases de datos</summary>
+          <p>
+            Aprende SQL y NoSQL para manejar información de forma profesional.
+          </p>
+          <button class="btn-inscribirse">Inscribirme</button>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto">
+      <h2>Contáctanos</h2>
+      <p>
+        Estamos listos para escuchar tu proyecto y ayudarte a hacerlo realidad.
+      </p>
+      <form>
+        <input type="text" placeholder="Tu nombre" required />
+        <input type="email" placeholder="Tu correo" required />
+        <textarea placeholder="¿En qué podemos ayudarte?" required></textarea>
+        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+      </form>
+      <div class="extra-contact">
+        <p>
+          O escríbenos directamente a
+          <a href="mailto:hola@admetriko.com">hola@admetriko.com</a>
+        </p>
+        <p>📍 Medellín, Colombia</p>
+        <p>
+          🌐 Síguenos en <a href="#">Instagram</a> | <a href="#">LinkedIn</a> |
+          <a href="#">Twitter</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>&copy; 2025 Admetriko. Todos los derechos reservados.</footer>
+  </body>
+</html>
